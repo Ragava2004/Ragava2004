@@ -12,10 +12,10 @@ Java • C • SQL • JavaScript
 HTML • CSS • JavaScript
 
 ### Tools
-Git • GitHub • VS Code • Arduino IDE
+Git • GitHub
 
 ### Databases
-MySQL • MongoDB
+SQL
 
 ---
 
