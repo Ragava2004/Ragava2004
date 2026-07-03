@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Ragavendiran</h1>
 <h3 align="center">A passionate Java Full Stack developer</h3>
 
+As a Software Developer, I enjoy building applications that solve real-world problems through clean, efficient, and scalable solutions. I am passionate about transforming ideas into practical software while creating intuitive user experiences and continuously improving my engineering skills.
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ragava2004&label=Profile%20views&color=0e75b6&style=flat" alt="ragava2004" /> </p>
 
 - 📫 How to reach me **ragavendiran.2004jamuna@gmail.com**
